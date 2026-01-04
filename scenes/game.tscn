@@ -1,0 +1,161 @@
+[gd_scene load_steps=10 format=3 uid="uid://c88sxhb25slm4"]
+
+[ext_resource type="Script" uid="uid://bjiq57vlartq5" path="res://scripts/game.gd" id="1_iywne"]
+[ext_resource type="Texture2D" uid="uid://dstj60jkk8ssy" path="res://assets/background/bg_game.png" id="2_p57ef"]
+[ext_resource type="AudioStream" uid="uid://di6fck3gi7jl7" path="res://assets/audio/bgm/bgm_game.mp3" id="3_u5sy4"]
+[ext_resource type="Texture2D" uid="uid://d2y5sb0nu5yj4" path="res://assets/button/btn_play.png" id="4_gee14"]
+[ext_resource type="Texture2D" uid="uid://dtb3qriousfra" path="res://assets/button/btn_menu.png" id="5_0tnpc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vtaks"]
+font_size = 35
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 0.39215687)
+
+[sub_resource type="LabelSettings" id="LabelSettings_iywne"]
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 0.49019608)
+
+[sub_resource type="LabelSettings" id="LabelSettings_p57ef"]
+font_size = 40
+shadow_size = 5
+shadow_color = Color(0, 0, 0, 0.49019608)
+
+[sub_resource type="LabelSettings" id="LabelSettings_u5sy4"]
+font_size = 30
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 0.49019608)
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_iywne")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 71.111084
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_p57ef")
+expand_mode = 1
+
+[node name="BGM_Game" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_u5sy4")
+volume_db = -15.0
+autoplay = true
+parameters/looping = true
+
+[node name="SFX_Player" type="AudioStreamPlayer" parent="."]
+
+[node name="LblSkor" type="Label" parent="."]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 15.0
+offset_right = 128.0
+offset_bottom = 64.0
+text = "Skor: 0"
+label_settings = SubResource("LabelSettings_vtaks")
+
+[node name="WadahSoal" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 426.0
+offset_top = 40.0
+offset_right = 726.0
+offset_bottom = 367.0
+
+[node name="ImgSoal" type="TextureRect" parent="WadahSoal"]
+custom_minimum_size = Vector2(300, 300)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TxtSoal" type="Label" parent="WadahSoal"]
+layout_mode = 2
+text = "Makanan apakah ini?"
+label_settings = SubResource("LabelSettings_iywne")
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="WadahJawaban" type="GridContainer" parent="."]
+layout_mode = 1
+offset_left = 374.0
+offset_top = 443.0
+offset_right = 778.0
+offset_bottom = 607.0
+columns = 2
+
+[node name="BtnA" type="Button" parent="WadahJawaban"]
+custom_minimum_size = Vector2(200, 80)
+layout_mode = 2
+text = "A. Jawaban A"
+
+[node name="BtnB" type="Button" parent="WadahJawaban"]
+custom_minimum_size = Vector2(200, 80)
+layout_mode = 2
+text = "B. Jawaban B"
+
+[node name="BtnC" type="Button" parent="WadahJawaban"]
+custom_minimum_size = Vector2(200, 80)
+layout_mode = 2
+text = "C. Jawaban C"
+
+[node name="BtnD" type="Button" parent="WadahJawaban"]
+custom_minimum_size = Vector2(200, 80)
+layout_mode = 2
+text = "D. Jawaban D"
+
+[node name="PanelGameOver" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.78431374)
+
+[node name="LblJudul" type="Label" parent="PanelGameOver"]
+layout_mode = 0
+offset_left = 373.0
+offset_top = 128.0
+offset_right = 780.0
+offset_bottom = 183.0
+text = "PERMAINAN SELESAI!"
+label_settings = SubResource("LabelSettings_p57ef")
+
+[node name="LblSkorAkhir" type="Label" parent="PanelGameOver"]
+layout_mode = 0
+offset_left = 464.0
+offset_top = 192.0
+offset_right = 689.0
+offset_bottom = 234.0
+text = "Nilai Kamu: 100"
+label_settings = SubResource("LabelSettings_u5sy4")
+
+[node name="BtnRestart" type="TextureButton" parent="PanelGameOver"]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 384.0
+offset_right = 528.0
+offset_bottom = 560.0
+texture_normal = ExtResource("4_gee14")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BtnMenu" type="TextureButton" parent="PanelGameOver"]
+layout_mode = 0
+offset_left = 576.0
+offset_top = 312.0
+offset_right = 988.53
+offset_bottom = 632.0
+texture_normal = ExtResource("5_0tnpc")
+ignore_texture_size = true
+stretch_mode = 5

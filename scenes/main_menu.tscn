@@ -1,0 +1,66 @@
+[gd_scene load_steps=7 format=3 uid="uid://6l84e6ckrgvn"]
+
+[ext_resource type="Texture2D" uid="uid://5qx5y827lyul" path="res://assets/background/bg_mainmenu.png" id="1_8ln24"]
+[ext_resource type="Script" uid="uid://bpwtgsac8nw15" path="res://scripts/main_menu.gd" id="1_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://bc77ilvs7u7gd" path="res://assets/button/btn_materi.png" id="2_rtw2f"]
+[ext_resource type="Texture2D" uid="uid://d2mgsmmdlt5ev" path="res://assets/button/btn_game.png" id="3_oa1go"]
+[ext_resource type="Texture2D" uid="uid://ifarb8qcmc7a" path="res://assets/button/btn_exit.png" id="4_tbmy8"]
+[ext_resource type="AudioStream" uid="uid://co4akeja8k3y3" path="res://assets/audio/bgm/bgm_mainmenu.mp3" id="5_jk1qb"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rtw2f")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 80.666626
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_8ln24")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BtnMateri" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 442.0869
+offset_top = 157.0
+offset_right = 709.9131
+offset_bottom = 311.0
+texture_normal = ExtResource("2_rtw2f")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="BtnGame" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 321.0
+offset_right = 712.0
+offset_bottom = 481.0
+texture_normal = ExtResource("3_oa1go")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="BtnExit" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 992.0
+offset_top = 488.0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture_normal = ExtResource("4_tbmy8")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BGM_Player" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_jk1qb")
+volume_db = -10.0
+autoplay = true
+parameters/looping = true

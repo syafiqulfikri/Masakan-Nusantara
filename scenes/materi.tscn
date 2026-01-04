@@ -1,0 +1,203 @@
+[gd_scene load_steps=16 format=3 uid="uid://duoxgyq4n2euy"]
+
+[ext_resource type="Texture2D" uid="uid://bxjolg5kwbdwf" path="res://assets/background/bg_materi.png" id="1_63qxo"]
+[ext_resource type="Script" uid="uid://b2p28q4vxvyjs" path="res://scripts/materi.gd" id="1_wgxtk"]
+[ext_resource type="AudioStream" uid="uid://dugt82vmatmem" path="res://assets/audio/bgm/bgm_materi.mp3" id="2_htovw"]
+[ext_resource type="Texture2D" uid="uid://cgy2071h5syfx" path="res://assets/button/btn_back.png" id="3_07cka"]
+[ext_resource type="Texture2D" uid="uid://dbtho38sv18qj" path="res://assets/makanan/mie_aceh.png" id="5_bs3wd"]
+[ext_resource type="Texture2D" uid="uid://btgyitpqcsh7p" path="res://assets/makanan/rendang.png" id="6_bl5wl"]
+[ext_resource type="Texture2D" uid="uid://d1useqpfyeqws" path="res://assets/makanan/pempek_kapal_selam.png" id="7_dovrh"]
+[ext_resource type="Texture2D" uid="uid://b56p16hc1lmx1" path="res://assets/makanan/kerak_telor.png" id="8_j7pbk"]
+[ext_resource type="Texture2D" uid="uid://b6ls4gmrn7ofm" path="res://assets/makanan/gudeg_komplit.png" id="9_1jxpl"]
+[ext_resource type="Texture2D" uid="uid://dwuqbbu44bhgp" path="res://assets/makanan/rawon.png" id="10_fcj28"]
+[ext_resource type="Texture2D" uid="uid://df61vdodu7tju" path="res://assets/makanan/sate_lilit.png" id="11_aesb6"]
+[ext_resource type="Texture2D" uid="uid://bxgs0iiihsnii" path="res://assets/makanan/ayam_taliwang.png" id="12_xm17e"]
+[ext_resource type="Texture2D" uid="uid://d0mnmmcvl3p24" path="res://assets/makanan/coto_makasar.png" id="13_8r1ko"]
+[ext_resource type="Texture2D" uid="uid://buvx6shs742p1" path="res://assets/makanan/papeda_ikan_kuah_kuning.png" id="14_a2fvj"]
+[ext_resource type="AudioStream" uid="uid://bof31661o3q38" path="res://assets/audio/sfx/click.wav" id="15_bs3wd"]
+
+[node name="Materi" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wgxtk")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 80.666626
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_63qxo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BtnBack" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1032.5333
+offset_bottom = -536.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_07cka")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 20
+theme_override_constants/v_separation = 20
+columns = 5
+
+[node name="Btn_MieAceh" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("5_bs3wd")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_Rendang" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("6_bl5wl")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_Pempek" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("7_dovrh")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_KerakTelor" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("8_j7pbk")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_Gudeg" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("9_1jxpl")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_Rawon" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("10_fcj28")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_SateLilit" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("11_aesb6")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_Taliwang" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("12_xm17e")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_Coto" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("13_8r1ko")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Btn_Papeda" type="TextureButton" parent="GridContainer"]
+custom_minimum_size = Vector2(180, 180)
+layout_mode = 2
+texture_normal = ExtResource("14_a2fvj")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="PanelOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.49803922)
+
+[node name="KotakInfo" type="Panel" parent="PanelOverlay"]
+custom_minimum_size = Vector2(800, 500)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -250.0
+offset_right = 400.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ImgMakanan" type="TextureRect" parent="PanelOverlay/KotakInfo"]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 54.0
+offset_right = 272.0
+offset_bottom = 246.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LblPenjelasan" type="Label" parent="PanelOverlay/KotakInfo"]
+layout_mode = 0
+offset_left = 336.0
+offset_top = 54.0
+offset_right = 720.0
+offset_bottom = 77.0
+text = "Ini adalah Rendang"
+autowrap_mode = 2
+
+[node name="BtnClose" type="TextureButton" parent="PanelOverlay/KotakInfo"]
+layout_mode = 0
+offset_left = 744.0
+offset_top = -2.0
+offset_right = 800.0
+offset_bottom = 54.0
+texture_normal = ExtResource("3_07cka")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="AudioPenjelasan" type="AudioStreamPlayer" parent="PanelOverlay/KotakInfo"]
+
+[node name="BGM_Materi" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_htovw")
+volume_db = -15.0
+autoplay = true
+parameters/looping = true
+
+[node name="SFX_Player" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("15_bs3wd")
